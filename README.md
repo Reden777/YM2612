@@ -1,4 +1,4 @@
-Yamaha YM2612 emulation attempt in python/c++. This is so that i dont need to use actual m68k/z80 assembly to program a Sega Mega Drive. It would be, technically at least, more convenient.
+Yamaha YM2612 and YM2608 emulation in python/c++. This is so that i dont need to use actual m68k/z80 assembly to program a Sega Mega Drive. It would be, technically at least, more convenient.
 
 2fm.py uses PyGame and renders to a wav. It processes how long you hold the key down for, making the note longer or shorter. The PyGame is a black screen, you basically play blind until i ask the ai to implement a piano roll or staff. Staff better in my opinion, but both may be helpful too.
 
