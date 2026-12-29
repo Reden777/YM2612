@@ -1,6 +1,9 @@
 # YM2612 + YM2608 Music Maker
-This repo has a YM2612 + YM2608 music maker with Python. It can read and process music staves, export to .vgm, and work with MML.
 
-Fix problems identified in problems.md
+This repository implements the `ym-music` Python package (`src/ym_music/`) for Yamaha YM2612 (OPN2) and YM2608 (OPNA) music synthesis, MML compilation, music staff reading/processing (MusicXML/MXL, ABC, ASCII staff & tablature), `.vgm`/`.vgz` export/parsing, `.wav` rendering, low-latency `sounddevice` real-time playback, and an interactive Tkinter Grand Staff + Piano Roll GUI.
 
-This file is more up to date than README.md currently
+## Development Commands
+
+- Run tests: `.\.venv\Scripts\pytest.exe`
+- CLI entrypoint: `.\.venv\Scripts\ym-music.exe` or `.\.venv\Scripts\python.exe -m ym_music`
+- Generated `.wav`, `.vgm`, `.vgz`, and `.png` outputs are gitignored; do not commit generated audio binaries.
