@@ -1,0 +1,25 @@
+; Classic Sega Mega Drive / YM2612 FM + Ch6 DAC demo
+#title Emerald Coast Act 1
+#author ym-music
+#chip ym2612
+#a4 440
+#tempo 136
+#key C
+
+; Custom punchy synth lead patch (@20)
+@20 = { alg=4 fb=6 name="md_lead" | mul=1 dt=2 tl=20 rs=1 ar=31 d1r=10 d2r=1 sl=2 rr=7 | mul=1 dt=0 tl=8 rs=0 ar=31 d1r=6 d2r=1 sl=1 rr=8 | mul=2 dt=6 tl=26 rs=1 ar=31 d1r=12 d2r=2 sl=3 rr=7 | mul=1 dt=5 tl=10 rs=0 ar=31 d1r=6 d2r=1 sl=1 rr=8 }
+
+; FM1: Bright lead melody (panned center)
+A @20 pC v14 q7 o5 l8 L [ c4 e g > c4 < b g | a4 g e d4 c4 : e4 g a g4 e4 | d4 c d e2 ]2
+
+; FM2: Brass harmony stab (panned slightly right)
+B @1 pR v11 q6 o4 l4 L [ e g a g | f e d2 : g > c < b g | f g g2 ]2
+
+; FM3: Electric piano arpeggio (panned left)
+C @0 pL v11 q7 o4 l8 L [ c e g > c < g e c e | f a > c < a g b > d < b ]2
+
+; FM4: Slap bassline (center)
+D @2 pC v15 q7 o2 l8 L [ c c > c < c g g > g < g | f f > f < f g g > g < g ]2
+
+; DAC (Channel 6): 8-bit PCM drum groove (b=kick, s=snare, h=hi-hat)
+DAC pC v14 l8 L [ b h s h b b s h | b h s h b h s c ]2

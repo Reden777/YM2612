@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ym-music"
+version = "0.2.0"
+description = "YM2612 (OPN2) & YM2608 (OPNA) FM/SSG/Rhythm music maker with MML, music staff reading/editing, VGM export, and real-time synthesis"
+readme = "README.md"
+license = "0BSD"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+audio = [
+    "sounddevice>=0.4.6",
+]
+dev = [
+    "pytest>=8.0",
+    "sounddevice>=0.4.6",
+]
+
+[project.scripts]
+ym-music = "ym_music.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
